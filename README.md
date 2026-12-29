@@ -12,4 +12,4 @@ I’m an Angular Developer building modern, accessible, and high-performance web
 
 📫 **Connect:** <strong>[Email](mailto:marvinrusinek@gmail.com)</strong> · <strong>[LinkedIn](https://www.linkedin.com/in/marvin-rusinek/)</string>
 
-![Profile Views](https://komarev.com)
+![Profile Views](https://www.github.com/marvinrusinek)
